@@ -1,3 +1,5 @@
 -r requirements-uas-tahap6.txt
-# Version recorded in the frozen TF-IDF joblib artifact.
+
+# Frozen artifact compatibility
 scikit-learn==1.9.1
+keras==3.15.1
